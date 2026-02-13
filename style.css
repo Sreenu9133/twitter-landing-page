@@ -1,0 +1,265 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    background-color: black;
+    color: white;
+}
+
+.hero-image {
+    width: 55%;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-text {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    height: 90vh;
+}
+
+
+.hero-text h1 {
+    font-size: 72px;
+    margin-bottom: 50px;
+}
+
+.hero-text h4 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    /* font-size: 20px; */
+    margin-bottom: 20px;
+}
+
+.btn-design {
+    width: 40%;
+    padding: 10px 10px;
+    font-size: 20px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.btn-design a {
+    text-decoration: none;
+    color: black;
+}
+
+.btn-design:hover {
+    background-color: #D7DBDC;
+}
+
+.privacy-text {
+    font-size: 11.5px;
+    color: grey;
+    margin-bottom: 50px;
+}
+
+.hero-text h3 {
+    margin-bottom: 10px;
+    margin-top: 50px;
+}
+
+.btn1 {
+    background-color: black;
+    color: white;
+    border: 1px solid rgb(168, 164, 164);
+}
+
+.btn1:hover {
+    background-color: #181919
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+
+footer li {
+    list-style: none;
+    font-size: 14px;
+    color: grey;
+    /* margin-bottom: 15px; */
+}
+
+footer li::after {
+    content: "|";
+    margin-left: 10px;
+    color: grey;
+}
+
+footer li:last-child::after {
+    content: "";
+}
+
+.or-divider {
+    border: none;
+    border-top: 1px solid #333;
+    text-align: center;
+    width: 40%;
+    margin-bottom: 20px;
+}
+
+.or-divider legend {
+    font-size: 18px;
+}
+
+
+/* css for register page*/
+
+.register-section {
+    background-color: #242D34;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    border-radius: 16px;
+    padding: 35px 50px;
+    width: 41%;
+    color: white;
+    box-sizing: border-box;
+    height: 90vh;
+}
+
+.register-section img {
+    width: 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 0 40px;
+    /* align-items: flex-start; 
+    justify-content: flex-start; */
+}
+
+form h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+form input {
+    width: 100%;
+    padding: 30px 20px;
+    margin-bottom: 30px;
+    border: 1px solid #b8b3b3;
+    border-radius: 7px;
+    font-size: 16px;
+    background-color: black;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #1DA1F2;
+    color: white;
+}
+
+form input:focus::placeholder {
+    color: #1DA1F2;
+}
+
+form label {
+    margin-bottom: 5px;
+    font-size: 17px;
+}
+
+form p {
+    font-size: 17px;
+    color: grey;
+    margin-bottom: 15px;
+}
+
+.btn2 {
+    width: 100%;
+    padding: 25px 10px;
+    font-size: 18px;
+    color: black;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 60px;
+}
+
+.dob-container {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.dob-box {
+    position: relative;
+    border: 1px solid #b8b3b3;
+    border-radius: 4px;
+    background-color: black;
+    padding: 30px 20px;
+    flex-grow: 1;
+}
+
+.month-box{
+    flex: 2;
+}
+
+.dob-box label {
+    display: block;
+    font-size: 13px;
+    color: #71767b;
+    margin-bottom: 2px;
+}
+
+.dob-box select {
+    width: 100%;
+    background: black;
+    border: none;
+    color: white;
+    font-size: 18px;
+    outline: none;
+    cursor: pointer;
+    color-scheme: dark;
+}
+
+.dob-box:focus-within {
+    border: 2px solid #1DA1F2;
+}
+
+.dob-box:focus-within label {
+    color: #1DA1F2;
+}
